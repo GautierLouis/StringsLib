@@ -1,0 +1,138 @@
+<?xml version='1.1' ?>
+<ivy-module version="2.0">
+  <info organisation="bundledPlugin" module="com.intellij.java" revision="AI-262.9437.185.2621.16467767" />
+  <configurations>
+    <conf name="default" visibility="public" />
+  </configurations>
+  <publications>
+    <artifact name="intellij.java.compiler.instrumentationUtil.java8" ext="jar" conf="default" url="plugins/java/lib" />
+    <artifact name="intellij.java.frontback.psi" ext="jar" conf="default" url="plugins/java/lib" />
+    <artifact name="intellij.java.frontback.psi.impl" ext="jar" conf="default" url="plugins/java/lib" />
+    <artifact name="intellij.libraries.test.discovery" ext="jar" conf="default" url="plugins/java/lib" />
+    <artifact name="intellij.java.execution.impl.shared" ext="jar" conf="default" url="plugins/java/lib" />
+    <artifact name="intellij.java.debugger.impl.shared" ext="jar" conf="default" url="plugins/java/lib" />
+    <artifact name="intellij.java.compiler.instrumentationUtil" ext="jar" conf="default" url="plugins/java/lib" />
+    <artifact name="jps-javac-extension" ext="jar" conf="default" url="plugins/java/lib" />
+    <artifact name="jps-launcher" ext="jar" conf="default" url="plugins/java/lib" />
+    <artifact name="intellij.java.guiForms.compiler" ext="jar" conf="default" url="plugins/java/lib" />
+    <artifact name="java-impl" ext="jar" conf="default" url="plugins/java/lib" />
+    <artifact name="netty-codec-protobuf" ext="jar" conf="default" url="plugins/java/lib" />
+    <artifact name="debugger-memory-agent" ext="jar" conf="default" url="plugins/java/lib" />
+    <artifact name="intellij.platform.jps.build.javac.rt" ext="jar" conf="default" url="plugins/java/lib" />
+    <artifact name="intellij.java.syntax" ext="jar" conf="default" url="plugins/java/lib" />
+    <artifact name="intellij.java.compiler.antTasks" ext="jar" conf="default" url="plugins/java/lib" />
+    <artifact name="intellij.java.psi" ext="jar" conf="default" url="plugins/java/lib" />
+    <artifact name="intellij.java.psi.impl" ext="jar" conf="default" url="plugins/java/lib" />
+    <artifact name="intellij.java.frontback.impl" ext="jar" conf="default" url="plugins/java/lib" />
+    <artifact name="kotlin-metadata" ext="jar" conf="default" url="plugins/java/lib" />
+    <artifact name="sa-jdwp" ext="jar" conf="default" url="plugins/java/lib" />
+    <artifact name="intellij-test-discovery-agent" ext="jar" conf="default" url="plugins/java/lib" />
+    <artifact name="jb-jdi" ext="jar" conf="default" url="plugins/java/lib" />
+    <artifact name="intellij.platform.jps.build.dependencyGraph" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.uiDesigner" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.java.unscramble" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.java.ui" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.java.uast" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.java.debugger.memory.agent" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.jvm.analysis.refactoring" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.java.terminal.backend" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.java.xml.dom.impl" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.jvm.analysis" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.java.debugger" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.java.manifest" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.java.impl.refactorings" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.java.execution" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.java.execution.impl.backend" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.java.impl.inspections" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.java.execution.impl" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.java.featuresTrainer" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.java.debugger.impl.backend" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.java.promo" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.java.uast.ide" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.java.copyright" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.java.debugger.impl.frontend" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.jvm.analysis.impl" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.java.performancePlugin" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.java.analysis" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.java.backend" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.java.remoteServers.impl" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.java.langInjection.jps" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.java.structureView" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.java.impl" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.java.codeserver.core" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.java.langInjection" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.jvm.analysis.quickFix" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.jsp.spi" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.java.compiler" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.java.typeMigration" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.java.vcs" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.jsp" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.java.frontend" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.platform.uast.ide" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.java.debugger.impl" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.java.codeserver.highlighting" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.java.structuralSearch" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.java.compiler.impl" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.java.indexing" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.java.remoteServers" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.java.execution.impl.frontend" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.java.terminal.frontend" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.java.indexing.impl" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.java" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.platform.jps.build" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.java.terminal.shared" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.platform.uast" ext="jar" conf="default" url="plugins/java/lib/modules" />
+    <artifact name="intellij.java.analysis.impl" ext="jar" conf="default" url="plugins/java/lib/modules" />
+  </publications>
+  <dependencies>
+    <dependency org="bundledPlugin" name="intellij.java.aetherDependencyResolver.plugin" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.kernel.backend" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.backend" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.stream" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.uast" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.uast.ide" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.externalSystem" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.java" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.vcs" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.java.analysis" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.java.indexing" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.java.execution" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.jsp" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.java.codeserver.core" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.java.codeserver.highlighting" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.java.indexing.impl" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.java.analysis.impl" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.structureView" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.regexp" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.externalSystem.impl" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.todo.backend" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.java.compiler" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.java.structureView" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.jsp.spi" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.todo" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.spellchecker" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.java.impl" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.jps.build" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.vcs.impl" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.java.impl.refactorings" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.structuralSearch" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.jvm.analysis" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.jvm.analysis.refactoring" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.java.aetherDependencyResolver" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.java.compiler.impl" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.java.uast" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.jgoodies.forms" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.caffeine" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.jps.build.dependencyGraph" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.vcs.impl.lang" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.java.typeMigration" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.java.manifest" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.java.debugger" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.java.impl.inspections" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.java.uast.ide" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.java.ui" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.jvm.analysis.quickFix" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.frontend" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.debugger.impl" rev="AI-262.9437.185.2621.16467767" />
+  </dependencies>
+</ivy-module>

@@ -1,0 +1,22 @@
+<?xml version='1.1' ?>
+<ivy-module version="2.0">
+  <info organisation="bundledModule" module="intellij.platform.macro" revision="AI-262.9437.185.2621.16467767" />
+  <configurations>
+    <conf name="default" visibility="public" />
+  </configurations>
+  <publications>
+    <artifact name="intellij.platform.macro" ext="jar" conf="default" url="lib" />
+  </publications>
+  <dependencies>
+    <dependency org="bundledModule" name="intellij.platform.analysis" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.core" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.core.ui" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.editor.ui" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.execution" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.ide.core" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.lang.core" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.projectModel" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.projectModel.impl" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.util.ui" rev="AI-262.9437.185.2621.16467767" />
+  </dependencies>
+</ivy-module>

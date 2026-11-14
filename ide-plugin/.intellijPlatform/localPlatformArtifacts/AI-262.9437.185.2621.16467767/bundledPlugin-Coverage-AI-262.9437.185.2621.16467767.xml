@@ -1,0 +1,22 @@
+<?xml version='1.1' ?>
+<ivy-module version="2.0">
+  <info organisation="bundledPlugin" module="Coverage" revision="AI-262.9437.185.2621.16467767" />
+  <configurations>
+    <conf name="default" visibility="public" />
+  </configurations>
+  <publications>
+    <artifact name="intellij.libraries.test.discovery" ext="jar" conf="default" url="plugins/java-coverage/lib" />
+    <artifact name="java-coverage" ext="jar" conf="default" url="plugins/java-coverage/lib" />
+    <artifact name="java-coverage-rt" ext="jar" conf="default" url="plugins/java-coverage/lib" />
+    <artifact name="coverage-report" ext="jar" conf="default" url="plugins/java-coverage/lib" />
+    <artifact name="intellij-test-discovery-agent" ext="jar" conf="default" url="plugins/java-coverage/lib" />
+    <artifact name="jacoco" ext="jar" conf="default" url="plugins/java-coverage/lib" />
+  </publications>
+  <dependencies>
+    <dependency org="bundledPlugin" name="com.intellij.java" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.java.backend" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.java.execution.impl" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.coverage" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.testRunner" rev="AI-262.9437.185.2621.16467767" />
+  </dependencies>
+</ivy-module>

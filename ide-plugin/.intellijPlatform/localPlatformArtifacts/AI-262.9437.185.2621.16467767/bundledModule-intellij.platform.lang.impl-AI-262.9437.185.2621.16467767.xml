@@ -1,0 +1,85 @@
+<?xml version='1.1' ?>
+<ivy-module version="2.0">
+  <info organisation="bundledModule" module="intellij.platform.lang.impl" revision="AI-262.9437.185.2621.16467767" />
+  <configurations>
+    <conf name="default" visibility="public" />
+  </configurations>
+  <publications>
+    <artifact name="intellij.platform.lang.impl" ext="jar" conf="default" url="lib" />
+  </publications>
+  <dependencies>
+    <dependency org="bundledModule" name="fleet.rhizomedb" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.caffeine" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.cli.parser" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.commons.lang3" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.commons.logging" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.fastutil" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.gson" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.guava" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.hash4j" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.jackson3" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.jackson3.databind" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.jackson3.module.kotlin" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.jsoup" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.kotlinx.collections.immutable" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.kotlinx.coroutines.core" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.kotlinx.html" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.kotlinx.serialization.core" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.kotlinx.serialization.json" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.kotlinx.serialization.protobuf" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.lz4" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.miglayout.swing" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.opentelemetry" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.opentelemetry.semconv" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.oro.matcher" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.pty4j" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.rd.core" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.rd.swing" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.stream" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.swingx" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.velocity" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.xz" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.analysis" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.analysis.impl" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.builtInServer" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.codeStyle" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.configurationStore.impl" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.core" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.core.impl" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.core.ui" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.diagnostic.telemetry" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.diff" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.diff.impl" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.editor.ex" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.editor.ui" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.execution" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.execution.impl" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.experiment" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.feedback" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.ide.concurrency" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.ide.core" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.ide.core.plugins" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.ide.impl" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.indexing" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.kernel" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.lang" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.lang.core" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.locking.impl" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.lvcs" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.macro" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.projectFrame" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.projectModel" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.projectModel.impl" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.rd.community" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.statistics" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.testIntegration" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.testIntegration.ui" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.usageView" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.usageView.impl" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.util.coroutines" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.util.diff" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.util.ex" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.util.ui" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.welcomeScreen.impl" rev="AI-262.9437.185.2621.16467767" />
+  </dependencies>
+</ivy-module>

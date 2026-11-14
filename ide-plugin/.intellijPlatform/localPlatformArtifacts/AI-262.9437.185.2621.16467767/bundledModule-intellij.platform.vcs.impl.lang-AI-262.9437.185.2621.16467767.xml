@@ -1,0 +1,33 @@
+<?xml version='1.1' ?>
+<ivy-module version="2.0">
+  <info organisation="bundledModule" module="intellij.platform.vcs.impl.lang" revision="AI-262.9437.185.2621.16467767" />
+  <configurations>
+    <conf name="default" visibility="public" />
+  </configurations>
+  <publications>
+    <artifact name="intellij.platform.vcs.impl.lang" ext="jar" conf="default" url="lib" />
+  </publications>
+  <dependencies>
+    <dependency org="bundledModule" name="intellij.libraries.fastutil" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.kotlinx.collections.immutable" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.analysis" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.codeStyle" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.core" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.core.impl" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.core.ui" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.diff" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.editor.ex" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.editor.ui" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.ide.core" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.ide.impl" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.indexing" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.lang" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.lang.impl" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.projectModel" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.projectModel.impl" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.statistics" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.util.diff" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.util.ui" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.vcs.impl" rev="AI-262.9437.185.2621.16467767" />
+  </dependencies>
+</ivy-module>

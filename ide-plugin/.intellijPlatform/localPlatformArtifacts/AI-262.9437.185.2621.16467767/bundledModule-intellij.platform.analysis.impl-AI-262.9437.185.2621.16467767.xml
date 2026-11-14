@@ -1,0 +1,37 @@
+<?xml version='1.1' ?>
+<ivy-module version="2.0">
+  <info organisation="bundledModule" module="intellij.platform.analysis.impl" revision="AI-262.9437.185.2621.16467767" />
+  <configurations>
+    <conf name="default" visibility="public" />
+  </configurations>
+  <publications>
+    <artifact name="intellij.platform.analysis.impl" ext="jar" conf="default" url="lib" />
+  </publications>
+  <dependencies>
+    <dependency org="bundledModule" name="intellij.libraries.caffeine" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.fastutil" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.gson" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.jackson3" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.jackson3.databind" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.jackson3.module.kotlin" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.kotlinx.collections.immutable" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.kotlinx.serialization.core" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.kotlinx.serialization.json" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.opentelemetry" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.opentelemetry.semconv" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.stream" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.analysis" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.codeStyle" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.core" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.core.impl" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.core.ui" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.diagnostic.telemetry" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.editor.ex" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.editor.ui" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.indexing" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.projectModel" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.projectModel.impl" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.util.ex" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.util.ui" rev="AI-262.9437.185.2621.16467767" />
+  </dependencies>
+</ivy-module>

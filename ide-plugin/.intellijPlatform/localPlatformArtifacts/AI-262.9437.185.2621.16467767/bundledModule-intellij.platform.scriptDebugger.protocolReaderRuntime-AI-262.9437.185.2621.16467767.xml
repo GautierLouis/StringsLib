@@ -1,0 +1,18 @@
+<?xml version='1.1' ?>
+<ivy-module version="2.0">
+  <info organisation="bundledModule" module="intellij.platform.scriptDebugger.protocolReaderRuntime" revision="AI-262.9437.185.2621.16467767" />
+  <configurations>
+    <conf name="default" visibility="public" />
+  </configurations>
+  <publications>
+    <artifact name="intellij.platform.scriptDebugger.protocolReaderRuntime" ext="jar" conf="default" url="lib" />
+  </publications>
+  <dependencies>
+    <dependency org="bundledModule" name="intellij.libraries.fastutil" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.gson" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.netty.buffer" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.netty.codec.http" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.backend" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.ide.impl" rev="AI-262.9437.185.2621.16467767" />
+  </dependencies>
+</ivy-module>

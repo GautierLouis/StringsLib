@@ -1,0 +1,27 @@
+<?xml version='1.1' ?>
+<ivy-module version="2.0">
+  <info organisation="bundledModule" module="intellij.java.execution.impl" revision="AI-262.9437.185.2621.16467767" />
+  <configurations>
+    <conf name="default" visibility="public" />
+  </configurations>
+  <publications>
+    <artifact name="intellij.java.execution.impl" ext="jar" conf="default" url="plugins/java/lib/modules" />
+  </publications>
+  <dependencies>
+    <dependency org="bundledPlugin" name="com.intellij.java" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledPlugin" name="Coverage" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.backend" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.java" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.java.codeserver.core" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.java.compiler" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.java.debugger" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.java.debugger.impl" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.java.execution" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.java.impl" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.java.indexing" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.smRunner" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.testRunner" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.vcs.impl" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.platform.vcs.impl.lang" rev="AI-262.9437.185.2621.16467767" />
+  </dependencies>
+</ivy-module>

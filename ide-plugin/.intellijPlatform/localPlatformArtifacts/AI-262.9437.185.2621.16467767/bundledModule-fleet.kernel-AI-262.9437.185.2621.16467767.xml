@@ -1,0 +1,15 @@
+<?xml version='1.1' ?>
+<ivy-module version="2.0">
+  <info organisation="bundledModule" module="fleet.kernel" revision="AI-262.9437.185.2621.16467767" />
+  <configurations>
+    <conf name="default" visibility="public" />
+  </configurations>
+  <publications>
+    <artifact name="fleet.kernel" ext="jar" conf="default" url="lib" />
+  </publications>
+  <dependencies>
+    <dependency org="bundledModule" name="fleet.rhizomedb" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="fleet.rhizomedb.transactor" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="fleet.rhizomedb.transactor.rebase" rev="AI-262.9437.185.2621.16467767" />
+  </dependencies>
+</ivy-module>

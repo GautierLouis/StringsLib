@@ -1,0 +1,21 @@
+<?xml version='1.1' ?>
+<ivy-module version="2.0">
+  <info organisation="bundledModule" module="fleet.util.core" revision="AI-262.9437.185.2621.16467767" />
+  <configurations>
+    <conf name="default" visibility="public" />
+  </configurations>
+  <publications>
+    <artifact name="fleet.util.core" ext="jar" conf="default" url="lib" />
+  </publications>
+  <dependencies>
+    <dependency org="bundledModule" name="fleet.multiplatform.shims" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="fleet.reporting.api" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="fleet.reporting.shared" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="fleet.util.logging.api" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="fleet.util.serialization" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.kotlinx.collections.immutable" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.kotlinx.coroutines.core" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.kotlinx.serialization.core" rev="AI-262.9437.185.2621.16467767" />
+    <dependency org="bundledModule" name="intellij.libraries.kotlinx.serialization.json" rev="AI-262.9437.185.2621.16467767" />
+  </dependencies>
+</ivy-module>
